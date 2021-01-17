@@ -1,4 +1,4 @@
-Welcome to the test wiki!
+Welcome to the [test](test) wiki!
 
 ![](https://user-images.githubusercontent.com/12103802/104827855-76780000-5817-11eb-8b95-22fe8d80330e.png?width=100px)
 
