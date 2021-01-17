@@ -1,1 +1,1 @@
-new page
+new [page](page 2)
