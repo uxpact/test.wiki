@@ -1,6 +1,6 @@
 Welcome to the test wiki!
 
-<figure class="image" width="100px"><img src="https://user-images.githubusercontent.com/12103802/104828202-80036700-581b-11eb-8f93-f1955b2e79ec.PNG"></figure>
+<figure class="image" style="width: 100px"><img src="https://user-images.githubusercontent.com/12103802/104828202-80036700-581b-11eb-8f93-f1955b2e79ec.PNG"></figure>
 
 ![](https://user-images.githubusercontent.com/12103802/104827855-76780000-5817-11eb-8b95-22fe8d80330e.png)
 
